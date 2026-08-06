@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Run artifacts
+logfile.log
+*.ipDict
+*.osDict
+
+# Per-tool output directories
+tools/*/IMAGES/
+tools/*/OUTPUT/
+
+# OS
+.DS_Store
+Thumbs.db
