@@ -1,0 +1,51 @@
+# file-processor
+
+Walks a directory and extracts file metadata.
+
+## What it does
+
+The `file_processor.py` tool processes files in a specified directory and displays detailed metadata for each file, including:
+
+- File path
+- File size (in bytes)
+- File creation time
+- File modification time
+- File owner UID
+- Hexadecimal representation of the file header (first 20 bytes)
+
+Uses the `FileProcessor` class to encapsulate file metadata extraction and header processing.
+
+## How to run
+
+```bash
+python file_processor.py
+```
+
+When prompted, enter the path to the directory containing files to process. For example:
+
+```
+Enter the path to the file you want to process: sample_files
+```
+
+The script will then process each file in that directory and print its metadata.
+
+## Dependencies
+
+- Python standard library only (no external packages required)
+  - `os`
+  - `time`
+  - `binascii`
+
+## Sample output
+
+```
+Processing File(s) ...
+
+-----------------------------------------------
+FileName:                sample_files/example.txt
+File Size:          45 Bytes
+File Created Time:  Thu Aug  1 10:15:30 2024
+File Modified Time: Thu Aug  1 10:15:30 2024
+File owner UID: 1000
+File header in hex:  b'48656c6c6f20576f726c6421...'
+```
