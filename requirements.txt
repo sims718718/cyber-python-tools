@@ -2,10 +2,11 @@ requests  # web-scraper, web-scraper-nlp-final
 beautifulsoup4  # web-scraper, web-scraper-nlp-final
 nltk  # nltk-transcript-analyzer, web-scraper-nlp-final
 Pillow  # exif-metadata-extractor, lsb-steganography
-prettytable  # general formatting and output
+prettytable  # exif-metadata-extractor, memdump-extractor, pcap-analyzer, nltk-transcript-analyzer, ml-anomaly-detection
 scapy  # tcp-client-server, packet-sniffer, pcap-analyzer
 pypcapfile  # pcap-analyzer
 pandas  # ml-anomaly-detection, data analysis
 matplotlib  # ml-anomaly-detection, visualization
 scikit-learn  # ml-anomaly-detection
+numpy  # ml-anomaly-detection
 virustotal-api  # virustotal-client

@@ -14,19 +14,10 @@ import random
 
 # Script Constants
 
-NAME    = "PYTHON Image Steganography"
-VERSION = "VERSION 2.0 October 2021"
-AUTHOR  = "Raven Sims"
-DEBUG   = True
 # Pixel tuple index
 RED   = 0
 GREEN = 1
 BLUE  = 2
-
-#Print Script Information
-print(NAME)
-print(VERSION)
-print(AUTHOR)
 
 #Obtain the Basic image information
 
@@ -63,6 +54,8 @@ choice = ''
 
 
 stegList = []
+
+height = width = 0
 
 while choice != "q":
     choice = input("Enter option for message to Stego:")

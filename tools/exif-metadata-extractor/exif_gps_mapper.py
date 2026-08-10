@@ -123,25 +123,18 @@ def ConvertToDegreesV1(lat, latRef, lon, lonRef):
     seconds = lon[2]
     lonDecimal = float ( (degrees +(minutes/60) + (seconds)/(60*60) ) )
 
-    if latRef == 'W':
+    if lonRef == 'W':
         lonDecimal = lonDecimal*-1.0
 
     return(latDecimal, lonDecimal)
 
 
-''' MAIN PROGRAM ENTRY SECTION '''
-
 if __name__ == "__main__":
-    '''
-    pyExif Main Entry Point
-    '''
     print("\nExtract EXIF Data from JPEG Files")
 
     print("Script Started", str(datetime.now()))
     print()
 
-    ''' PROCESS EACH JPEG FILE SECTION '''
-    # MY CODE ENTERED HERE
     resultTable = PrettyTable(['File-Name', 'Lat','Lon', 'TimeStamp', 'Make', 'Model'])
     latLonList = []
     csvRows = []
@@ -214,9 +207,8 @@ if __name__ == "__main__":
 
 print(resultTable)
 
-''' CSV EXPORT SECTION '''
-if len(sys.argv) > 2:
-    csvPath = sys.argv[2]
+if len(sys.argv) > 1:
+    csvPath = sys.argv[1]
 else:
     csvPath = input("Enter a path for the CSV output (default: exif_results.csv): ")
     if not csvPath:

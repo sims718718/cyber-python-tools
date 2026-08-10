@@ -79,12 +79,6 @@ if __name__ == '__main__':
     if not os.path.exists(IMG_SAVE):
         os.makedirs(IMG_SAVE)
 
-    print("\n")
-    print("Script: WebScraper")
-    print("Version 1.0")
-    print("Author: Raven Sims")
-    print("\n")
-
     page = requests.get(url)       # retrieve a page from your favorite website
     soup = BeautifulSoup(page.text, 'html.parser')  # convert the page into soup
 

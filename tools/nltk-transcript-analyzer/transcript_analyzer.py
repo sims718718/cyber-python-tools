@@ -54,21 +54,18 @@ class classNLTKQuery:
 
     def printVocabSize(self):
         print ("\n\nCalculating Vocabulary Size...")
-        ''' YOUR CODE GOES HERE '''
         wordSet = len(set(self.TextCorpus))
 
         print(wordSet)
 
     def printCollocation(self):
         print ("\n\nCompiling Top 100 Collocations ...")
-        ''' YOUR CODE GOES HERE '''
         self.TextCorpus.collocations(num=100)
 
     def searchWordOccurrence(self):
         myWord = input("\n\nEnter Search Word : ")
         if myWord:
             print("Searching for: ", myWord)
-            ''' YOUR CODE GOES HERE '''
             wordCount = self.TextCorpus.count(myWord)
             print("Word Count:", wordCount)
 
@@ -76,7 +73,6 @@ class classNLTKQuery:
         myWord = input("\n\nEnter word to Concord : ")
         if myWord:
             print ("Compiling First 100 Concordance Entries ...")
-            ''' YOUR CODE GOES HERE '''
             self.TextCorpus.concordance(myWord)
             #print(textConcordance)
 
@@ -85,14 +81,12 @@ class classNLTKQuery:
         myWord = input("\n\nEnter seed word : ")
         if myWord:
             print ("Compiling First 200 Similiarity Entries ...")
-            ''' YOUR CODE GOES HERE '''
             self.TextCorpus.similar(myWord) #Using built in simliar function
 
     def printWordIndex(self):
         myWord = input("\n\nFind first occurrence of what Word? : ")
         if myWord:
             print("Searching for first occurrence of: ", myWord)
-            ''' YOUR CODE GOES HERE '''
             test = self.TextCorpus.index(myWord) #Using built in index fucntion
             print("Index of word:",test)
 
@@ -100,7 +94,6 @@ class classNLTKQuery:
         print ("\n\nCompiling Vocabulary Frequencies")
 
         tbl = PrettyTable(["Vocabulary", "Occurs"])
-        ''' YOUR CODE GOES HERE '''
 
         wordSet = sorted(set(self.TextCorpus)) # creating a sorted list of unique words
         for eachWord in wordSet:

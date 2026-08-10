@@ -12,6 +12,8 @@ from PIL import Image
 
 tbl = PrettyTable(['FilePath', 'FileSize', 'Ext', 'Format', 'Width', 'Height', 'Type'])
 
+resultString = ""
+
 dirPath = input("Enter a directory: ")
 if not os.path.isdir(dirPath):
     print("Invalid Dirctory....please try again")

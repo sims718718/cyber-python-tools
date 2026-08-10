@@ -191,6 +191,11 @@ if __name__ == '__main__':
         for pkt in capture.packets:
             pktCnt += 1
 
+            # Reset per-packet fields so an under-populated branch (e.g. ARP,
+            # which doesn't set ports/ttl, or ICMP, which doesn't set ports)
+            # can't leave a NameError or stale values from the previous packet.
+            srcIP = dstIP = transport = ttl = srcPort = dstPort = srcPortName = dstPortName = icmpType = icmpCode = ""
+
             # extract the hour the packet was captured
             timeStruct  = time.gmtime(pkt.timestamp)
             capHour     = timeStruct.tm_hour - 1

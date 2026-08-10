@@ -103,7 +103,7 @@ def ScrapePhone(webpage):
 
 #Function to gather Zipcodes
 def ScrapeZipCode(webpage):
-    zipcode = re.findall("(\d{5})", scrapedPage.text)
+    zipcode = re.findall(r"(\d{5})", scrapedPage.text)
     print("Possible zipcodes found:",zipcode)
 
 #Functions to gather all the text from the page
@@ -174,12 +174,6 @@ if __name__ == '__main__':
     IMG_SAVE = "./IMAGES/"  # Directory to store images
     OUT_SAVE = "./OUTPUT/"
     scrapedUrls = []
-
-    print("\n")
-    print("Script: WebScraper")
-    print("Version 1.0")
-    print("Author: Raven Sims")
-    print("\n")
 
     # Create the directory if necessary
     if not os.path.exists(IMG_SAVE):
