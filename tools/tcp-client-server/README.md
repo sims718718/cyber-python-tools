@@ -47,7 +47,7 @@ Example `clientlogfile.txt` contents after a successful run:
 Attempt Connection to:  <hostname> 5555
 Socket Connected ...
 Sending Message to Server: Hello
-Recieved b'8b1a9953c4611296a827abf8c47804d'
+Recieved b'8b1a9953c4611296a827abf8c47804d7'
 ```
 
 And the corresponding `serverlogfile.txt`:
@@ -56,7 +56,7 @@ And the corresponding `serverlogfile.txt`:
 [*] Listening on 0.0.0.0:5555
 [*] Accepted connection from 127.0.0.1:<port>
 [*] Received: Hello
-[*] Hash sent: 8b1a9953c4611296a827abf8c47804d
+[*] Hash sent: 8b1a9953c4611296a827abf8c47804d7
 ```
 
 Both log files are append-mode and runtime-generated -- they are not
