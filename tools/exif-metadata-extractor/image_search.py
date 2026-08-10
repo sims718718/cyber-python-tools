@@ -39,7 +39,7 @@ else:
 
         tbl.align = "l"
         resultString = tbl.get_string(sortby="FileSize", reversesort=True)
-    print(resultString)
+print(resultString)
 
 
 print("\n Script End")
