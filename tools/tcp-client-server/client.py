@@ -2,10 +2,12 @@
 TCP client for the tcp-client-server pair.
 
 Connects to a server on the same host at port 5555, sends a randomly
-chosen word, and prints the MD5 hash the server sends back. Retries up
-to 10 times. All output is redirected to clientlogfile.txt in the working
-directory instead of the console (by original design) -- check that file
-to see what happened.
+chosen word, and prints the MD5 hash the server sends back. Attempts a
+connection inside a loop that allows up to 10 iterations, but exits the
+program immediately on any error (`sys.exit(err)`) -- so in practice it
+never retries past the first failure. All output is redirected to
+clientlogfile.txt in the working directory instead of the console (by
+original design) -- check that file to see what happened.
 
 Author: Raven Sims
 """

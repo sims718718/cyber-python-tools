@@ -53,16 +53,18 @@ to accept the default (`exif_results.csv`), e.g.:
 Enter a path for the CSV output (default: exif_results.csv): exif_results.csv
 ```
 
-The CSV output path can also be passed as the second command-line argument to
-skip the prompt:
+The CSV output path can also be passed as a command-line argument to skip the
+prompt:
 
 ```bash
-python exif_gps_mapper.py sample_images exif_results.csv
+python exif_gps_mapper.py [output.csv]
 ```
 
-(Note: the first CLI arg is not consumed by the script — the directory is
-always read from the interactive prompt — so a directory argument, if passed,
-is ignored; only `sys.argv[2]` is used, for the CSV path.)
+For example:
+
+```bash
+python exif_gps_mapper.py exif_results.csv
+```
 
 ## Dependencies
 

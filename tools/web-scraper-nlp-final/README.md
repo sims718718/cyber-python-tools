@@ -72,10 +72,6 @@ pip install requests beautifulsoup4 nltk
 ## Example Output
 
 ```
-Script: WebScraper
-Version 1.0
-Author: Raven Sims
-
 ---------------------------------------------
 [+]Urls/Links from website:  https://example.com
 https://example.com/about

@@ -1,6 +1,6 @@
 # Security Toolkit
 
-A curated collection of security and forensics tools for educational and practical use. This toolkit comprises practical implementations of common cybersecurity tasks including packet analysis, cryptography, steganography, malware analysis, and anomaly detection. Originally developed as coursework for CYBV 473 (Practical Skills in Cybersecurity) at the University of Arizona, these tools have been polished and organized for wider use.
+A curated collection of security and forensics tools for educational and practical use. This toolkit comprises practical implementations of common cybersecurity tasks including packet analysis, cryptography, steganography, malware analysis, and anomaly detection. Originally developed as coursework for CYBV 473 (Practical Skills in Cybersecurity), these tools have been polished and organized for wider use.
 
 ## Tools
 
@@ -25,7 +25,7 @@ A curated collection of security and forensics tools for educational and practic
 
 ### Requirements
 
-- Python 3.6 or higher
+- Python 3.9–3.11 recommended. All tools work on Python 3.12+ except `pcap-analyzer`, which requires Python < 3.12 (see its README).
 - Dependencies (install via `pip install -r requirements.txt`)
 
 ### Installation

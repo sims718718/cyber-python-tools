@@ -42,10 +42,23 @@ The script will then process each file in that directory and print its metadata.
 Processing File(s) ...
 
 -----------------------------------------------
-FileName:                sample_files/example.txt
-File Size:          45 Bytes
-File Created Time:  Thu Aug  1 10:15:30 2024
-File Modified Time: Thu Aug  1 10:15:30 2024
-File owner UID: 1000
-File header in hex:  b'48656c6c6f20576f726c6421...'
+FileName:                sample_files\hjgavsdf.txt
+File Size:           28 Bytes
+File Created Time:   Sun Aug  9 17:58:04 2026
+File Modified Time:  Sun Aug  9 17:58:04 2026
+File owner UID:  0
+File header in hex:  b'736f6d65206f7468657220737475666620666f72'
+-----------------------------------------------
+FileName:                sample_files\tets.txt
+File Size:           26 Bytes
+File Created Time:   Sun Aug  9 17:58:06 2026
+File Modified Time:  Sun Aug  9 17:58:06 2026
+File owner UID:  0
+File header in hex:  b'7468697320697320736f6d7468696e6720692063'
+
+
+Script End
 ```
+
+(Timestamps, path separators, and owner UID above reflect an actual run on
+Windows; exact values will vary by platform and by when you run it.)

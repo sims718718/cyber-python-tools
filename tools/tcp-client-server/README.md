@@ -16,7 +16,10 @@ connection is received within 20 seconds.
 
 Connects to a server on the same host at port `5555`, sends one randomly
 chosen word from a small fixed word list, and prints the hash the server
-sends back. It retries up to 10 times if a connection attempt fails.
+sends back. It attempts a connection inside a loop that allows up to 10
+iterations, but any error (including a failed connection) exits the
+program immediately via `sys.exit(err)` -- so in practice it never retries
+past the first failure.
 
 Both scripts redirect their own stdout into a log file instead of printing
 to the console (this is how the original scripts were written) -- the

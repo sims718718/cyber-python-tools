@@ -38,10 +38,6 @@ pip install requests beautifulsoup4
 ## Example Output
 
 ```
-Script: WebScraper
-Version 1.0
-Author: Raven Sims
-
 ---------------------------------------------
 [+]Extracting Images from:  https://example.com
 [+]Please Wait
